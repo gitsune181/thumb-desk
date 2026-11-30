@@ -23,7 +23,11 @@ jobs:
       - name: Verify tag matches version
         run: |
           version="$(node -p "require('./package.json').version")"
-          test "v${version}" = "${{ github.ref_name }}"
+          tag="${{ github.ref_name }}"
+          if [ "$tag" != "v${version}" ] && ! printf '%s\n' "$tag" | grep -Eq "^v${version}-[0-9]{8}T[0-9]{6}[+-][0-9]{4}$"; then
+            echo "Tag $tag must be v${version} or include a full timestamp."
+            exit 1
+          fi
 
       - name: Verify source
         run: npm run check

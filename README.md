@@ -19,9 +19,9 @@ Không cần cài đặt, giải nén, quyền Administrator hoặc chạy serve
 
 ## Phiên bản
 
-- Web: `1.2.0`
-- Tag: `v1.2.0`
-- Ngày cập nhật: `17/11/2026`
+- Web: `1.3.15`
+- Tag: `v1.3.15`
+- Ngày cập nhật: `19/11/2026`
 
 ## Chức năng chính
 
